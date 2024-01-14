@@ -1,4 +1,3 @@
-// lib/getBaseUrl.ts
 import "server-only";
 import { headers } from "next/headers";
 

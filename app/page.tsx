@@ -25,9 +25,6 @@ export default async function Home() {
       </Suspense>
       <DeliveryBanner />
 
-      {/* <CategorySection title="Produce" size="sm" maxShow={10} viewMoreHref="/category/produce" count={produce.length}>
-        {produce.slice(0, 10).map((p) => <ProductCardServer key={p.id} product={p} />)}
-      </CategorySection> */}
       <Suspense fallback={<ProductShelfFallback title="Produce" size="sm" maxShow={10} viewMoreHref="/category/produce" />}>
         <ProductShelf title="Produce" size="sm" maxShow={10} viewMoreHref="/category/produce" products={produce} />
       </Suspense>
@@ -36,9 +33,6 @@ export default async function Home() {
         <ProductShelf title="Meat" size="sm" maxShow={10} viewMoreHref="/category/meat" products={meat} />
       </Suspense>
 
-      {/* <CategorySection title="Daily Essentials" size="lg" maxShow={10} viewMoreHref="/category/essentials" count={essentials.length}>
-        {essentials.slice(0, 10).map((p) => <ProductCardWideServer key={p.id} product={p} />)}
-      </CategorySection> */}
       <Suspense fallback={<ProductShelfFallback title="Daily Essentials" size="lg" maxShow={10} viewMoreHref="/category/essentials" />}>
         <ProductShelf title="Daily Essentials" size="lg" maxShow={10} viewMoreHref="/category/essentials" products={essentials} />
       </Suspense>

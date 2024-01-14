@@ -1,7 +1,7 @@
 import { Zap } from "lucide-react";
-import SmartBadge from "@/components/SmartBadge";            // client
-import SmartCTAButton from "@/components/buttons/SmartCTAButton";    // client
-import { getSmartListBadges } from "@/lib/server-data";      // server fetcher
+import SmartBadge from "@/components/SmartBadge";
+import SmartCTAButton from "@/components/buttons/SmartCTAButton";    
+import { getSmartListBadges } from "@/lib/server-data";     
 
 export default async function SmartListBanner() {
   const badges = await getSmartListBadges();
